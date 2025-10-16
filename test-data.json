@@ -1,0 +1,88 @@
+{
+  "credentials": {
+    "valid": {
+      "phone": "0794174833",
+      "password": "123123"
+    },
+    "invalid": {
+      "phone": "0000000000",
+      "password": "wrongpassword"
+    },
+    "testUsers": [
+      {
+        "id": "user1",
+        "phone": "0794174833",
+        "password": "123123",
+        "description": "Test user for automation"
+      }
+    ]
+  },
+  "products": {
+    "hongTraDao": {
+      "name": "Hồng Trà Đào (L)",
+      "price": "65.000 ₫",
+      "customizations": {
+        "size": "L",
+        "sweetness": "Nhiều",
+        "teaStrength": "Nhiều",
+        "iceAmount": "Nhiều"
+      }
+    },
+    "testProducts": [
+      {
+        "name": "Hồng Trà Đào (L)",
+        "category": "BEST SELLERS - TRÀ THƠM CHẤT LƯỢNG",
+        "defaultSize": "L",
+        "price": "65.000 ₫"
+      },
+      {
+        "name": "Trà Sữa Phúc Long (L)",
+        "category": "BEST SELLERS - TRÀ SỮA ĐẬM VỊ",
+        "defaultSize": "L",
+        "price": "59.000 ₫"
+      }
+    ]
+  },
+  "urls": {
+    "base": "https://phuclong.com.vn",
+    "login": "https://phuclong.com.vn/login",
+    "home": "https://phuclong.com.vn/",
+    "menu": "https://phuclong.com.vn/menu/banh-trung-thu--c111"
+  },
+  "selectors": {
+    "userIcon": "i:nth-of-type(2)",
+    "phoneInput": "input[placeholder*='Số điện thoại']",
+    "passwordInput": "input[type='password']",
+    "continueButton": "button:has-text('Tiếp tục')",
+    "loginButton": "button:has-text('Đăng nhập')",
+    "logoutButton": "text=Đăng xuất",
+    "productButton": "button:has-text('Chọn Size')",
+    "addToCartButton": "button:has-text('Đặt mua')",
+    "cartIcon": "div:has-text(/^[0-9]+$/)"
+  },
+  "timeouts": {
+    "short": 5000,
+    "medium": 10000,
+    "long": 30000,
+    "pageLoad": 30000,
+    "action": 10000
+  },
+  "performance": {
+    "pageLoadMax": 5000,
+    "loginMax": 3000,
+    "orderMax": 10000
+  },
+  "testConfig": {
+    "retries": {
+      "ci": 2,
+      "local": 0
+    },
+    "workers": {
+      "ci": 1,
+      "local": "auto"
+    },
+    "screenshot": "only-on-failure",
+    "video": "retain-on-failure",
+    "trace": "on-first-retry"
+  }
+}

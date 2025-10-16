@@ -1,0 +1,18 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="16.075581999999997">
+<testsuite name="phuclong-automation-test.js" timestamp="2025-10-16T05:07:33.197Z" hostname="Microsoft Edge" tests="1" failures="0" skipped="0" time="14.38" errors="0">
+<testcase name="Phúc Long Coffee &amp; Tea - Complete Flow Test › Complete Flow: Đăng nhập → Đặt hàng → Đăng xuất" classname="phuclong-automation-test.js" time="14.38">
+<system-out>
+<![CDATA[🌐 Truy cập website Phúc Long...
+🔐 Bắt đầu đăng nhập...
+✅ Đăng nhập thành công!
+🛒 Bắt đầu đặt hàng...
+⚙️ Tùy chỉnh sản phẩm...
+✅ Đặt hàng thành công!
+🚪 Bắt đầu đăng xuất...
+✅ Đăng xuất thành công!
+🎉 Hoàn thành toàn bộ quy trình: Đăng nhập → Đặt hàng → Đăng xuất
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,45 @@
+{
+  "name": "phuclong-automation-tests",
+  "version": "1.0.0",
+  "description": "Automation test suite for Phúc Long Coffee & Tea website",
+  "main": "phuclong-automation-test.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:mobile": "playwright test --project='Mobile Chrome'",
+    "test:login": "playwright test --grep 'TC001'",
+    "test:order": "playwright test --grep 'TC002'",
+    "test:logout": "playwright test --grep 'TC003'",
+    "test:e2e": "playwright test --grep 'TC004'",
+    "test:negative": "playwright test --grep 'TC005'",
+    "test:responsive": "playwright test --grep 'TC006'",
+    "test:performance": "playwright test --grep 'Performance'",
+    "test:accessibility": "playwright test --grep 'Accessibility'",
+    "test:report": "playwright show-report",
+    "install:browsers": "playwright install",
+    "codegen": "playwright codegen https://phuclong.com.vn"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "e2e",
+    "phuclong",
+    "coffee",
+    "tea"
+  ],
+  "author": "DocGO Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "playwright": "^1.40.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
